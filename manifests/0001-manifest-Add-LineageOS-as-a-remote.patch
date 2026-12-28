@@ -1,0 +1,25 @@
+From 10b2c2fc67d2d4e95d32b31f04eab238b2269f3d Mon Sep 17 00:00:00 2001
+From: Inhishonor <inhishonor@protonmail.com>
+Date: Mon, 28 Dec 2026 15:00:21 -0700
+Subject: [PATCH] manifest: Add LineageOS as a remote
+
+Change-Id: I2359732fbdc1febd272ca493dd2438a8c9e62fa1
+---
+ default.xml | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/default.xml b/default.xml
+index df2c881e..c6bc0eda 100644
+--- a/default.xml
++++ b/default.xml
+@@ -4,6 +4,7 @@
+ <manifest>
+   <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/heads/17"/>
+   <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/heads/17"/>
++  <remote name="lineageos" fetch="https://github.com/LineageOS/" revision="refs/heads/lineage-24.0"/>
+   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/"/>
+   <default revision="refs/tags/android-17.0.0_r1" remote="aosp" sync-j="4"/>
+   <superproject name="platform/superproject" remote="aosp" revision="android-17.0.0_r1"/>
+-- 
+2.56.1
+

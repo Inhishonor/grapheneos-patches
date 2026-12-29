@@ -1,0 +1,40 @@
+From ca83b49abd593ae977c9a22a4d5b3861bbd1fa8e Mon Sep 17 00:00:00 2001
+From: Inhishonor <inhishonor@protonmail.com>
+Date: Tue, 29 Dec 2026 09:25:46 -0700
+Subject: [PATCH] calendar: Switch to AOSPCalendarTest
+
+Otherwise it will conflict with Etar.
+---
+ tests/Android.bp      | 2 +-
+ tests/AndroidTest.xml | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/tests/Android.bp b/tests/Android.bp
+index 126987d6..8b96033b 100644
+--- a/tests/Android.bp
++++ b/tests/Android.bp
+@@ -21,7 +21,7 @@ package {
+ }
+ 
+ android_test {
+-    name: "CalendarTests",
++    name: "AOSPCalendarTests",
+     jacoco: {
+         include_filter: ["com.android.calendar.*"],
+     },
+diff --git a/tests/AndroidTest.xml b/tests/AndroidTest.xml
+index 45f79a6f..041495be 100644
+--- a/tests/AndroidTest.xml
++++ b/tests/AndroidTest.xml
+@@ -18,7 +18,7 @@
+     <option name="test-suite-tag" value="apct-instrumentation" />
+     <target_preparer class="com.android.tradefed.targetprep.suite.SuiteApkInstaller">
+         <option name="cleanup-apks" value="true" />
+-        <option name="test-file-name" value="CalendarTests.apk" />
++        <option name="test-file-name" value="AOSPCalendarTests.apk" />
+         <option name="test-file-name" value="Calendar.apk" />
+     </target_preparer>
+ 
+-- 
+2.56.1
+

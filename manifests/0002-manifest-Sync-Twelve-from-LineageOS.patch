@@ -1,7 +1,7 @@
-From af0461ea41388f46fbbad9c9acf7468f70094759 Mon Sep 17 00:00:00 2001
+From 168d4474a0a9e1d2c2afbe9263273c23c929a06b Mon Sep 17 00:00:00 2001
 From: Inhishonor <inhishonor@protonmail.com>
 Date: Mon, 28 Dec 2026 15:01:06 -0700
-Subject: [PATCH] manifest: Sync Twelve from LineageOS
+Subject: [PATCH 2/2] manifest: Sync Twelve from LineageOS
 
 Change-Id: I984080644486625450de5f761c09fde0b9fc1e2b
 ---
@@ -9,12 +9,12 @@ Change-Id: I984080644486625450de5f761c09fde0b9fc1e2b
  1 file changed, 1 insertion(+)
 
 diff --git a/default.xml b/default.xml
-index c6bc0eda..4bbf2dfc 100644
+index 83a90ff7..a4271a41 100644
 --- a/default.xml
 +++ b/default.xml
-@@ -786,6 +786,7 @@
+@@ -783,6 +783,7 @@
    <project path="packages/apps/Traceur" name="platform/packages/apps/Traceur" groups="pdk-fs,sysui-studio,pdk-cw-tvc"/>
-   <project path="packages/apps/TvSettings" name="platform_packages_apps_TvSettings" groups="pdk-fs,pdk-cw-tvc" remote="grapheneos" aosp-name="platform/packages/apps/TvSettings"/>
+   <project path="packages/apps/TvSettings" name="platform/packages/apps/TvSettings" groups="pdk-fs,pdk-cw-tvc"/>
    <project path="packages/apps/TvSystemUI" name="platform/packages/apps/TvSystemUI" groups="pdk-fs"/>
 +  <project path="packages/apps/Twelve" name="android_packages_apps_Twelve" remote="lineageos"/>
    <project path="packages/apps/UniversalMediaPlayer" name="platform/packages/apps/UniversalMediaPlayer"/>
